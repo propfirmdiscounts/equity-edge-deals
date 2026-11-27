@@ -1,6 +1,6 @@
 # Equity Edge Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Equity Edge discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "30% Off Flagship Evaluation Accounts".
+As of November 2026, the verified Equity Edge discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday Flat Prices From $69 To $299".
 
 > Equity Edge Ltd., proudly based in Saint Lucia, is a dynamic prop trading firm dedicated to empowering traders with the virtual capital, tools, and insights they need to thrive in today’s fast-paced markets. Established with a vision to democratize trading, we provide access to simulated accounts ranging from $2,500 to $100,000, enabling our community to test strategies and maximize profits without personal financial risk. Our innovative platform, backed by cutting-edge technology, supports real-time data analysis and seamless execution, making us a go-to choice for serious traders.
 > What sets us apart is our strategic partnership with top social media influencers, who bring market trends and opportunities directly to our audience. Through engaging content on X, Instagram, TikTok, YouTube, and beyond, our affiliates amplify our reach, connecting with a global network of aspiring traders. We foster a transparent, trader-first culture, ensuring clear communication and fair practices—our commitment to integrity is at the heart of every deal.
@@ -11,22 +11,23 @@ As of November 2026, the verified Equity Edge discount code is PFD — 20% OFF, 
 - Code: PFD
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-08-03
-- Trustpilot: [4.2/5 (2754 reviews)](https://www.trustpilot.com/review/equityedge.io)
+- Last deal published: 2026-11-27
+- Trustpilot: [4.2/5 (2788 reviews)](https://www.trustpilot.com/review/equityedge.io)
 - GitHub repository: [Equity Edge Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/equity-edge-deals)
 - Activate: [Activate Equity Edge Discount Code](https://propfirmdiscount.com/go/equityedge)
 - Firm page: [Equity Edge Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/equity-edge/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Equity Edge API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Equity Edge deal: 30% Off Flagship Evaluation Accounts
+## Latest Equity Edge deal: Black Friday Flat Prices From $69 To $299
 
-- Published: 2026-08-03
-- Offer ends: Ended
-- Offer: 30% off
-- Scope: Flagship Challenge, 1-Step, 2-Step
+- Published: 2026-11-27
+- Offer ends: 2026-11-30 23:59
+- Offer: $69-$299
+- Event: Black Friday
+- Scope: Instant Account (100K, 200K, 300K) And 1 Step Legacy (50K, 100K)
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Equity Edge Deal Page](https://propfirmdiscount.com/deals/equity-edge/equity-edge-30-discount-flagship/)
+- Deal page: [Equity Edge Deal Page](https://propfirmdiscount.com/deals/equity-edge/equity-edge-black-friday-flat-prices-instant-legacy/)
 
 ## Equity Edge Discount Code & Deals History FAQ
 
@@ -40,18 +41,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Equity Edge deal?**
 
-**30% Off Flagship Evaluation Accounts** — published 2026-08-03. Offer ends: Ended. The offer is 30% off.
+**Black Friday Flat Prices From $69 To $299** — published 2026-11-27. Offer ends: 2026-11-30 23:59. The offer is $69-$299.
 
 ---
 
 ## Equity Edge Deals History
 
-Total deals tracked: **41**
+Total deals tracked: **42**
 
-### 2026 (12 deals)
+### 2026 (13 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-27 | Equity Edge: Black Friday Flat Prices From $69 To $299 | $69-$299 | 2026-11-30 23:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-black-friday-flat-prices-instant-legacy/) |
 | 2026-08-03 | Equity Edge: 30% Off Flagship Evaluation Accounts | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-30-discount-flagship/) |
 | 2026-05-31 | Equity Edge: Eid Mubarak Special: 100K Instant Funded Account For $65 | Only $65 | Ended | Eid al-Adha | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-eid-mubarak-100k-instant-65/) |
 | 2026-05-30 | Equity Edge: Eid Mubarak Promotion: 200K Instant Funded Account For $159 | Only $159 | Ended | Eid al-Adha | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-eid-mubarak-200k-instant-159/) |
