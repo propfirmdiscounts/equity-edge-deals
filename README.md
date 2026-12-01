@@ -1,6 +1,6 @@
 # Equity Edge Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Equity Edge discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday Flat Prices From $69 To $299".
+As of December 2026, the verified Equity Edge discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday Flat Prices From $69 To $299".
 
 > Equity Edge Ltd., proudly based in Saint Lucia, is a dynamic prop trading firm dedicated to empowering traders with the virtual capital, tools, and insights they need to thrive in today’s fast-paced markets. Established with a vision to democratize trading, we provide access to simulated accounts ranging from $2,500 to $100,000, enabling our community to test strategies and maximize profits without personal financial risk. Our innovative platform, backed by cutting-edge technology, supports real-time data analysis and seamless execution, making us a go-to choice for serious traders.
 > What sets us apart is our strategic partnership with top social media influencers, who bring market trends and opportunities directly to our audience. Through engaging content on X, Instagram, TikTok, YouTube, and beyond, our affiliates amplify our reach, connecting with a global network of aspiring traders. We foster a transparent, trader-first culture, ensuring clear communication and fair practices—our commitment to integrity is at the heart of every deal.
@@ -12,7 +12,7 @@ As of November 2026, the verified Equity Edge discount code is PFD — 20% OFF, 
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-27
-- Trustpilot: [4.2/5 (2788 reviews)](https://www.trustpilot.com/review/equityedge.io)
+- Trustpilot: [4.2/5 (2816 reviews)](https://www.trustpilot.com/review/equityedge.io)
 - GitHub repository: [Equity Edge Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/equity-edge-deals)
 - Activate: [Activate Equity Edge Discount Code](https://propfirmdiscount.com/go/equityedge)
 - Firm page: [Equity Edge Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/equity-edge/)
