@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 13553,
+    "title": "200K Instant Funded Account Priced At $199",
+    "offer_type": "coupon",
+    "discount_value": "$199",
+    "scope": [
+      "200K Instant Funded Account"
+    ],
+    "date_published": "2026-12-01",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-01",
+    "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/",
+    "prop_firm": "Equity Edge",
+    "prop_firm_slug": "equity-edge",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/equityedge",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/"
+  },
+  {
+    "deal_id": 13552,
+    "title": "300K Instant Funded Account Priced At $379",
+    "offer_type": "coupon",
+    "discount_value": "$379",
+    "scope": [
+      "300K Instant Funded Account"
+    ],
+    "date_published": "2026-12-01",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-01",
+    "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-funded-379/",
+    "prop_firm": "Equity Edge",
+    "prop_firm_slug": "equity-edge",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/equityedge",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/"
+  },
+  {
     "deal_id": 13499,
     "title": "Black Friday Flat Prices From $69 To $299",
     "offer_type": "deal",
@@ -8,7 +48,7 @@
       "Instant Account (100K, 200K, 300K) And 1 Step Legacy (50K, 100K)"
     ],
     "date_published": "2026-11-27",
-    "date_exp": "2026-11-30 23:59",
+    "date_exp": "2026-11-30 23:59 (ended)",
     "event": "Black Friday",
     "last_verified": "2026-11-27",
     "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-black-friday-flat-prices-instant-legacy/",
