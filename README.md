@@ -22,7 +22,7 @@ As of December 2026, the verified Equity Edge discount code is PFD — 20% OFF, 
 ## Latest Equity Edge deal: Day 11 Giveaway 15 x $100,000 Accounts
 
 - Published: 2026-12-23
-- Offer ends: 2026-12-23
+- Offer ends: 2026-12-23 (ended)
 - Offer: 15 x $100,000 Accounts
 - Event: Christmas
 - Scope: Christmas Giveaway Entry By Like, Repost And Tagging 3 Traders
@@ -41,7 +41,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Equity Edge deal?**
 
-**Day 11 Giveaway 15 x $100,000 Accounts** — published 2026-12-23. Offer ends: 2026-12-23. The offer is 15 x $100,000 Accounts.
+**Day 11 Giveaway 15 x $100,000 Accounts** — published 2026-12-23. Offer ends: 2026-12-23 (ended). The offer is 15 x $100,000 Accounts.
 
 ---
 
@@ -53,7 +53,7 @@ Total deals tracked: **47**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-23 | Equity Edge: Day 11 Giveaway 15 x $100,000 Accounts | 15 x $100,000 Accounts | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/) |
+| 2026-12-23 | Equity Edge: Day 11 Giveaway 15 x $100,000 Accounts | 15 x $100,000 Accounts | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/) |
 | 2026-12-21 | Equity Edge: Christmas 150K Instant for $109 | Only $109 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/) |
 | 2026-12-02 | Equity Edge: Instant Accounts From $40, Plans at 50% Off | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/) |
 | 2026-12-01 | Equity Edge: 200K Instant Funded Account Priced At $199 | $199 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/) |
