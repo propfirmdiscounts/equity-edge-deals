@@ -1,5 +1,85 @@
 [
   {
+    "deal_id": 14206,
+    "title": "$300K Instant Account for $299 at Christmas",
+    "offer_type": "coupon",
+    "discount_value": "Only $299",
+    "scope": [
+      "$300K Instant Account, Christmas"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-25 18:59",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/",
+    "prop_firm": "Equity Edge",
+    "prop_firm_slug": "equity-edge",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/equityedge",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/"
+  },
+  {
+    "deal_id": 14205,
+    "title": "$200K Instant Account for $179 at Christmas",
+    "offer_type": "coupon",
+    "discount_value": "Only $179",
+    "scope": [
+      "$200K Instant Account, Christmas"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-25 18:59",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/",
+    "prop_firm": "Equity Edge",
+    "prop_firm_slug": "equity-edge",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/equityedge",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/"
+  },
+  {
+    "deal_id": 14204,
+    "title": "$100K Instant Account for $65 at Christmas",
+    "offer_type": "coupon",
+    "discount_value": "Only $65",
+    "scope": [
+      "$100K Instant Account, Christmas"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-25 18:59",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/",
+    "prop_firm": "Equity Edge",
+    "prop_firm_slug": "equity-edge",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/equityedge",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/"
+  },
+  {
+    "deal_id": 14200,
+    "title": "Christmas Account Saving at 50% Off With Free Instant",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "Account Purchase, Free Instant Account, Excludes Flagship"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "Limited time",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-50-off-free-instant/",
+    "prop_firm": "Equity Edge",
+    "prop_firm_slug": "equity-edge",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/equityedge",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/"
+  },
+  {
     "deal_id": 14146,
     "title": "Day 11 Giveaway 15 x $100,000 Accounts",
     "offer_type": "deal",
