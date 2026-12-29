@@ -58,7 +58,7 @@ Total deals tracked: **51**
 | 2026-12-24 | Equity Edge: $100K Instant Account for $65 at Christmas | Only $65 | 2026-12-25 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/) |
 | 2026-12-24 | Equity Edge: Christmas Account Saving at 50% Off With Free Instant | 50% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-50-off-free-instant/) |
 | 2026-12-23 | Equity Edge: Day 11 Giveaway 15 x $100,000 Accounts | 15 x $100,000 Accounts | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/) |
-| 2026-12-21 | Equity Edge: Christmas 150K Instant for $109 | Only $109 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/) |
+| 2026-12-21 | Equity Edge: Christmas 150K Instant for $109 | Only $109 | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/) |
 | 2026-12-02 | Equity Edge: Instant Accounts From $40, Plans at 50% Off | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-december-instant-40-50-off-plans/) |
 | 2026-12-01 | Equity Edge: 200K Instant Funded Account Priced At $199 | $199 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-funded-199/) |
 | 2026-12-01 | Equity Edge: 300K Instant Funded Account Priced At $379 | $379 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-funded-379/) |
